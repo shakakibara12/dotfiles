@@ -124,7 +124,7 @@ vim.keymap.set("n", "<leader>dt", "<cmd>r!date<CR>")
 -- Highlight yanked text
 vim.api.nvim_create_autocmd("TextYankPost", {
 	callback = function()
-		vim.hl.on_yank({ timeout = 100 })
+		vim.hl.hl_op({ timeout = 100 })
 	end,
 })
 
